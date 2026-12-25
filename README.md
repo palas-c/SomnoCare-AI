@@ -254,25 +254,13 @@ Planned features:
 
 ---
 
-## Contributors
 
-This project was developed as part of an academic AI/ML project at  
-Modern Institute of Engineering and Technology (MIET).
 
 ### Project Team
 
 - **Palash Chal** — Machine Learning Engineering, Backend Development, Streamlit Application Development, Model Integration
 
-- **Suraj Basu** — Project Research and Documentation
 
-- **Monorama Adhikary** — Research Support and Testing
-
-- **Monisha Maji** — Documentation and Project Analysis
-
-
-### Project Guide
-
-- **Partha Ghosh** — Faculty Guide, Modern Institute of Engineering and Technology (MIET)
 
 ---
 
